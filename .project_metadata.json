@@ -1,0 +1,18 @@
+{
+  "files": [
+    "package.json",
+    "webpack.config.js",
+    "src/index.js",
+    "src/App.js",
+    "public/index.html",
+    ".babelrc",
+    ".gitignore",
+    "README.md"
+  ],
+  "entry_point": "src/index.js",
+  "dependencies": [
+    "package.json"
+  ],
+  "created_at": "2025-08-01T06:17:23.305073",
+  "updated_at": "2025-08-01T06:17:23.305082"
+}
